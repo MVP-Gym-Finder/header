@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "build": "webpack -d --w",
-    "start": "nodemon ./server/index.js"
+    "build": "node init && webpack -d --w",
+    "start": "node init && nodemon ./server/index.js"
   },
   "repository": {
     "type": "git",
